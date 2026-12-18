@@ -1,6 +1,6 @@
 # Guelph Sidewalks Layer
 
-Turns the City of Guelph [Sidewalks](https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData2/FeatureServer/0)
+Turns the City of Guelph [Sidewalks](https://explore.guelph.ca/datasets/fcf2afab991346f8bdf8e0233680b77d_0)
 layer (~5,245 lines, 716 km built) into map-tile layers that OpenStreetMap
 mappers can add to the **JOSM** and **iD** editors as a reference overlay, and
 a weekly page listing the City sidewalks OSM has no line for, street by
